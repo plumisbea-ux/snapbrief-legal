@@ -1,0 +1,83 @@
+﻿<!-- [2026-12-28] - 변경 사항: SnapBrief 글로벌 배포용 공식 지원 랜딩 페이지(docs/index.html) 작성. 변경 이유: Google Play Console 개발자 웹사이트 및 약관·개인정보처리방침 URL 호스팅용. -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapBrief — On-Device Field Photo Report &amp; Estimate App</title>
+  <style>
+    :root { --ink:#14171A; --muted:#6E7681; --bg:#FFFFFF; --soft:#F4F5F7; --border:#ECEEF1; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Malgun Gothic',sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
+    .wrap { max-width:760px; margin:0 auto; padding:40px 20px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .brand { font-size:20px; font-weight:800; letter-spacing:-0.4px; }
+    .lang-btn { background:var(--soft); border:none; border-radius:8px; padding:6px 12px; font-weight:700; cursor:pointer; color:var(--ink); }
+    h1 { font-size:30px; line-height:1.25; margin:32px 0 12px; letter-spacing:-0.6px; }
+    p.lead { color:var(--muted); font-size:16px; margin:0 0 28px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-bottom:32px; }
+    .card { background:var(--soft); border-radius:14px; padding:18px; }
+    .card h3 { margin:0 0 6px; font-size:15px; }
+    .card p { margin:0; font-size:13.5px; color:var(--muted); }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .btn { display:inline-block; padding:12px 18px; border-radius:12px; text-decoration:none; font-weight:700; font-size:14px; }
+    .btn-primary { background:var(--ink); color:#fff; }
+    .btn-outline { border:1px solid var(--border); color:var(--ink); background:#fff; }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+    .en { display:none; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">SnapBrief</div>
+    <button class="lang-btn" onclick="toggleLang()" id="langBtn">English</button>
+  </header>
+
+  <section class="ko">
+    <h1>현장 사진대지 · 점검 보고서 · 견적서를<br>오프라인으로 1분 만에</h1>
+    <p class="lead">건설·인테리어·설비·전기·방수·누수복구·시설관리 현장 전문가를 위한 100% 온디바이스 보고서 작성 앱입니다.</p>
+    <div class="grid">
+      <div class="card"><h3>PDF · Word · Excel · HTML</h3><p>서버 대기 없이 기기에서 즉시 편집 가능한 공식 서류를 생성합니다.</p></div>
+      <div class="card"><h3>디지털 보드판 · 도면 핀</h3><p>공사 현황판 자동 합성, 평면도 위치 핀, 화살표·도형 주석을 지원합니다.</p></div>
+      <div class="card"><h3>날씨 자동기록 · 쌍방서명</h3><p>작업 시간대 날씨·기온·습도 자동 기록과 현장 직접 전자서명을 제공합니다.</p></div>
+    </div>
+    <div class="links">
+      <a class="btn btn-primary" href="./privacy.html">개인정보처리방침</a>
+      <a class="btn btn-outline" href="./terms.html">서비스 이용약관</a>
+      <a class="btn btn-outline" href="mailto:plumisbea@gmail.com">고객 지원 문의</a>
+    </div>
+  </section>
+
+  <section class="en">
+    <h1>Field Photo Reports, Checklists &amp; Estimates<br>100% On-Device in 1 Minute</h1>
+    <p class="lead">Built for construction, HVAC, plumbing, electrical, roofing, restoration, and facility inspection professionals.</p>
+    <div class="grid">
+      <div class="card"><h3>PDF · Word · Excel · HTML</h3><p>Generate editable office documents and clean PDFs offline on your device.</p></div>
+      <div class="card"><h3>Photo Markup &amp; Floor Plan Pins</h3><p>Arrows, shapes, text callouts, digital site signboards, and floor plan pins.</p></div>
+      <div class="card"><h3>Auto Weather &amp; Dual Signatures</h3><p>Automatic timestamped weather/GPS logging and on-screen dual e-signatures.</p></div>
+    </div>
+    <div class="links">
+      <a class="btn btn-primary" href="./privacy.html?lang=en">Privacy Policy</a>
+      <a class="btn btn-outline" href="./terms.html?lang=en">Terms of Service</a>
+      <a class="btn btn-outline" href="mailto:plumisbea@gmail.com">Contact Support</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 SnapBrief. All rights reserved. · Support: plumisbea@gmail.com
+  </footer>
+</div>
+<script>
+  let isEn = new URLSearchParams(location.search).get('lang') === 'en';
+  function applyLang() {
+    document.querySelector('.ko').style.display = isEn ? 'none' : 'block';
+    document.querySelector('.en').style.display = isEn ? 'block' : 'none';
+    document.getElementById('langBtn').textContent = isEn ? '한국어' : 'English';
+  }
+  function toggleLang() { isEn = !isEn; applyLang(); }
+  applyLang();
+</script>
+</body>
+</html>
+

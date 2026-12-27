@@ -1,0 +1,120 @@
+﻿<!-- [2026-12-28] - 변경 사항: Google Play 및 글로벌 스토어 심사 기준(카메라·위치·마이크·결제·데이터 삭제)을 모두 충족하는 한/영 개인정보처리방침(docs/privacy.html) 작성. 변경 이유: 정식 앱 출시 시 스토어 등록 필수 URL 제공. -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — SnapBrief</title>
+  <style>
+    :root { --ink:#14171A; --muted:#57606A; --soft:#F4F5F7; --border:#E5E8EB; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Malgun Gothic',sans-serif; color:var(--ink); background:#fff; line-height:1.7; }
+    .wrap { max-width:780px; margin:0 auto; padding:32px 20px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding-bottom:18px; border-bottom:1px solid var(--border); margin-bottom:28px; }
+    a { color:var(--ink); }
+    .lang-btn { background:var(--soft); border:none; border-radius:8px; padding:6px 12px; font-weight:700; cursor:pointer; }
+    h1 { font-size:26px; margin:0 0 6px; }
+    .meta { font-size:13px; color:var(--muted); margin-bottom:24px; }
+    h2 { font-size:17px; margin:26px 0 8px; padding-top:10px; border-top:1px solid var(--border); }
+    p, li { font-size:14.5px; color:#24292F; }
+    ul { padding-left:20px; }
+    .notice { background:var(--soft); padding:14px 16px; border-radius:12px; font-size:14px; margin:16px 0; }
+    .en { display:none; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="./index.html" style="font-weight:800;text-decoration:none;">← SnapBrief</a>
+    <button class="lang-btn" onclick="toggleLang()" id="langBtn">English</button>
+  </header>
+
+  <article class="ko">
+    <h1>개인정보처리방침</h1>
+    <div class="meta">시행일자: 2026년 12월 28일 · 서비스명: SnapBrief</div>
+
+    <div class="notice">
+      <strong>핵심 원칙 (100% 온디바이스 로컬 저장):</strong> SnapBrief은 사용자가 작성한 현장 사진, 보고서, 견적서, 전자서명, 음성 메모 데이터를 당사 서버로 수집하거나 저장하지 않습니다. 모든 데이터는 사용자의 기기 내부에만 저장됩니다.
+    </div>
+
+    <h2>1. 수집하는 정보 및 기기 권한 사용 목적</h2>
+    <ul>
+      <li><strong>카메라 및 사진 보관함 (CAMERA / PHOTOS):</strong> 현장 사진 촬영, 도면(평면도) 불러오기, 회사 로고 등록, 보고서(PDF/DOCX/XLSX/HTML) 생성에만 사용되며 외부 서버로 전송되지 않습니다.</li>
+      <li><strong>위치 정보 (ACCESS_FINE_LOCATION / COARSE_LOCATION):</strong> 사용자가 '현재 위치·날씨 자동 기록' 버튼을 눌렀을 때 일회성으로 위도·경도를 확인하여 도로명 주소와 작업 시간대 날씨를 조회하는 데만 사용됩니다. 백그라운드 위치 추적은 수행하지 않습니다.</li>
+      <li><strong>마이크 및 음성 인식 (RECORD_AUDIO):</strong> 사용자가 마이크 버튼을 눌러 현장 메모를 음성으로 입력할 때 기기 내장 음성인식 엔진(OS STT)에 전달하는 용도로만 사용되며, 음성 파일은 저장되거나 당사 서버로 전송되지 않습니다.</li>
+      <li><strong>결제 정보:</strong> 유료 구독(Pro / Team) 결제는 Google Play Billing을 통해 전적으로 Google이 처리하며, 당사는 신용카드 번호 등 민감한 결제 정보를 수집하거나 보관하지 않습니다.</li>
+    </ul>
+
+    <h2>2. 제3자 서비스 및 외부 API 연동</h2>
+    <p>사용자가 아래 기능을 명시적으로 실행하는 경우에 한해 최소한의 기술 요청이 외부 서비스로 전송됩니다.</p>
+    <ul>
+      <li><strong>Open-Meteo API:</strong> 작업 시간대의 기온·습도·풍속·날씨 조회를 위해 위도·경도 및 작업 날짜만 전송합니다(개인 식별 정보 없음).</li>
+      <li><strong>OpenStreetMap Nominatim:</strong> GPS 좌표를 현장 도로명 주소로 변환하기 위해 위도·경도만 전송합니다.</li>
+      <li><strong>Google Play Billing:</strong> 인앱 구독 결제 및 구매 내역 복원 검증을 위해 Google Play 서비스를 사용합니다.</li>
+    </ul>
+
+    <h2>3. 데이터 보관, 백업 및 삭제 방법</h2>
+    <ul>
+      <li>모든 보고서·사진·설정은 사용자 기기의 로컬 저장소(SQLite 및 앱 전용 폴더)에만 보관됩니다.</li>
+      <li>사용자가 직접 <code>.fsnap</code> 백업 파일을 생성하여 Google Drive, iCloud, 이메일 등으로 공유하는 경우, 해당 파일의 관리 책임은 사용자에게 있습니다.</li>
+      <li><strong>데이터 삭제:</strong> 앱 내에서 개별 보고서를 삭제하거나 기기에서 SnapBrief 앱을 삭제(제거)하면 모든 로컬 데이터가 즉시 영구 삭제됩니다. 당사 서버에는 사용자 데이터가 존재하지 않습니다.</li>
+    </ul>
+
+    <h2>4. 아동의 개인정보 보호</h2>
+    <p>SnapBrief은 현장 실무자 및 사업자를 위한 업무용 앱으로, 만 14세 미만(또는 각 국가 법정 아동 연령 미만)의 아동을 대상으로 하지 않으며 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+    <h2>5. 개인정보 보호책임자 및 문의처</h2>
+    <p>개인정보 처리와 관련한 문의는 아래 이메일로 연락해 주시기 바랍니다.<br>
+    이메일: <strong>plumisbea@gmail.com</strong></p>
+  </article>
+
+  <article class="en">
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective Date: December 28, 2026 · App: SnapBrief</div>
+
+    <div class="notice">
+      <strong>Local-First Principle (100% On-Device Storage):</strong> SnapBrief does NOT collect, upload, or store your field photos, inspection reports, estimates, signatures, or voice notes on our servers. All user content stays exclusively on your device.
+    </div>
+
+    <h2>1. Permissions &amp; How We Use Them</h2>
+    <ul>
+      <li><strong>Camera &amp; Photo Library:</strong> Used solely to capture jobsite photos, import floor plans/company logos, and embed images into your local PDF, DOCX, XLSX, and HTML reports.</li>
+      <li><strong>Location (GPS):</strong> Accessed only when you tap "Auto-Fill Location &amp; Weather" to retrieve the street address and weather conditions for your work timestamp. We never track your location in the background.</li>
+      <li><strong>Microphone (Speech-to-Text):</strong> Used solely when you tap the microphone button to dictate field notes using your device's built-in speech recognition engine. Audio recordings are not stored or transmitted to us.</li>
+      <li><strong>Payments:</strong> Subscriptions (Pro / Team) are processed securely by Google Play Billing. We never access or store your payment card details.</li>
+    </ul>
+
+    <h2>2. Third-Party Services</h2>
+    <ul>
+      <li><strong>Open-Meteo API:</strong> Receives only approximate latitude/longitude and work date/time to return temperature, humidity, wind speed, and weather conditions (no personal identifiers).</li>
+      <li><strong>OpenStreetMap Nominatim:</strong> Receives coordinates solely to convert GPS coordinates into a human-readable street address.</li>
+      <li><strong>Google Play Billing:</strong> Used for processing in-app subscriptions and restoring purchases.</li>
+    </ul>
+
+    <h2>3. Data Retention, Backup &amp; Deletion</h2>
+    <ul>
+      <li>All reports, checklists, photos, and settings are stored locally on your device.</li>
+      <li>If you export a <code>.fsnap</code> backup file to your own Google Drive, iCloud, or email, that file is governed by your chosen storage provider.</li>
+      <li><strong>Data Deletion:</strong> You can delete individual reports inside the app or uninstall SnapBrief at any time to permanently remove all local data. Because we do not operate user-data servers, no remote copy exists.</li>
+    </ul>
+
+    <h2>4. Children's Privacy</h2>
+    <p>SnapBrief is a professional productivity tool for field contractors and inspectors and is not directed to children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+    <h2>5. Contact Us</h2>
+    <p>If you have questions about this Privacy Policy, please contact:<br>
+    Email: <strong>plumisbea@gmail.com</strong></p>
+  </article>
+</div>
+<script>
+  let isEn = new URLSearchParams(location.search).get('lang') === 'en';
+  function applyLang() {
+    document.querySelector('.ko').style.display = isEn ? 'none' : 'block';
+    document.querySelector('.en').style.display = isEn ? 'block' : 'none';
+    document.getElementById('langBtn').textContent = isEn ? '한국어' : 'English';
+  }
+  function toggleLang() { isEn = !isEn; applyLang(); }
+  applyLang();
+</script>
+</body>
+</html>
+
